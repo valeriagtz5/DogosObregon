@@ -1,0 +1,10 @@
+/Users/valeria/NetBeansProjects/ObregonDogos-Persistencia/src/main/java/gutierrez/valeria/obregondogos/persistencia/ClienteDAO.java
+/Users/valeria/NetBeansProjects/ObregonDogos-Persistencia/src/main/java/gutierrez/valeria/obregondogos/persistencia/HotDogDAO.java
+/Users/valeria/NetBeansProjects/ObregonDogos-Persistencia/src/main/java/gutierrez/valeria/obregondogos/persistencia/IClienteDAO.java
+/Users/valeria/NetBeansProjects/ObregonDogos-Persistencia/src/main/java/gutierrez/valeria/obregondogos/persistencia/IGenericoDAO.java
+/Users/valeria/NetBeansProjects/ObregonDogos-Persistencia/src/main/java/gutierrez/valeria/obregondogos/persistencia/IHotDogDAO.java
+/Users/valeria/NetBeansProjects/ObregonDogos-Persistencia/src/main/java/gutierrez/valeria/obregondogos/persistencia/IPedidoDAO.java
+/Users/valeria/NetBeansProjects/ObregonDogos-Persistencia/src/main/java/gutierrez/valeria/obregondogos/persistencia/IPedidoDetalleDAO.java
+/Users/valeria/NetBeansProjects/ObregonDogos-Persistencia/src/main/java/gutierrez/valeria/obregondogos/persistencia/PedidoDAO.java
+/Users/valeria/NetBeansProjects/ObregonDogos-Persistencia/src/main/java/gutierrez/valeria/obregondogos/persistencia/PedidoDetalleDAO.java
+/Users/valeria/NetBeansProjects/ObregonDogos-Persistencia/src/main/java/gutierrez/valeria/obregondogos/persistencia/utils/JPAUtil.java

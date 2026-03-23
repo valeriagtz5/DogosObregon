@@ -1,0 +1,10 @@
+gutierrez/valeria/obregondogos/persistencia/IPedidoDAO.class
+gutierrez/valeria/obregondogos/persistencia/ClienteDAO.class
+gutierrez/valeria/obregondogos/persistencia/utils/JPAUtil.class
+gutierrez/valeria/obregondogos/persistencia/IGenericoDAO.class
+gutierrez/valeria/obregondogos/persistencia/PedidoDetalleDAO.class
+gutierrez/valeria/obregondogos/persistencia/IClienteDAO.class
+gutierrez/valeria/obregondogos/persistencia/IPedidoDetalleDAO.class
+gutierrez/valeria/obregondogos/persistencia/IHotDogDAO.class
+gutierrez/valeria/obregondogos/persistencia/HotDogDAO.class
+gutierrez/valeria/obregondogos/persistencia/PedidoDAO.class
